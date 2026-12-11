@@ -9,9 +9,9 @@ services:
     envVars:
       - key: NODE_VERSION
         value: 20
-      - key: MONGODB_URI
-        sync: false
-      - key: JWT_SECRET
+      - key: mongodb+srv://bhavesh:Ramesh-77@campusfinder.jtbidji.mongodb.net/campusfinder?retryWrites=true&w=majority
+        sync: True
+      - key: campusfinder_secret_key_123456789
         generateValue: true
       - key: JWT_EXPIRES_IN
         value: 7d
